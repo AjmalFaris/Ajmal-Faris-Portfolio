@@ -1,0 +1,42 @@
+/* ============================================================
+   variables.css  –  Design tokens & CSS custom properties
+   ============================================================ */
+
+:root {
+  /* Colors */
+  --bg:            #07070f;
+  --bg2:           #0d0d1a;
+  --indigo:        #4f46e5;
+  --indigo-light:  #6366f1;
+  --pink:          #ec4899;
+  --cyan:          #06b6d4;
+  --amber:         #f59e0b;
+  --white:         #f8fafc;
+  --gray:          #94a3b8;
+  --gray2:         #334155;
+
+  /* Glass / card surfaces */
+  --card-bg:       rgba(255, 255, 255, 0.03);
+  --card-border:   rgba(255, 255, 255, 0.07);
+
+  /* Typography */
+  --font-head: 'Syne', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+
+  /* Spacing scale */
+  --space-xs:  8px;
+  --space-sm:  16px;
+  --space-md:  24px;
+  --space-lg:  48px;
+  --space-xl:  80px;
+  --space-2xl: 120px;
+
+  /* Border radii */
+  --radius-sm:  8px;
+  --radius-md:  12px;
+  --radius-lg:  20px;
+  --radius-xl:  24px;
+
+  /* Transitions */
+  --ease-out:  cubic-bezier(0.4, 0, 0.2, 1);
+}

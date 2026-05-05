@@ -1,0 +1,96 @@
+/* ============================================================
+   Skills.css
+   ============================================================ */
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+}
+
+.skill-item { margin-bottom: 24px; }
+
+.skill-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.skill-name {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--white);
+  letter-spacing: .5px;
+}
+
+.skill-pct {
+  font-size: 12px;
+  color: var(--cyan);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.skill-bar-bg {
+  height: 6px;
+  background: rgba(255, 255, 255, .07);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.skill-bar-fill {
+  height: 100%;
+  width: 0%;
+  border-radius: 3px;
+  background: linear-gradient(90deg, var(--indigo), var(--cyan));
+  position: relative;
+  transition: width 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.skill-bar-fill.shimmer::after {
+  content: '';
+  position: absolute;
+  top: 0; right: 0;
+  width: 60px; height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,.5), transparent);
+  animation: shimmerBar .6s ease forwards 1.2s;
+  transform: translateX(60px);
+}
+
+/* ---- Tech chip cloud ---- */
+.tech-cloud { margin-top: 64px; }
+
+.tech-cloud-title {
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--gray);
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.chips-wrap { display: flex; flex-wrap: wrap; gap: 10px; }
+
+.chip {
+  padding: 8px 16px;
+  background: rgba(255, 255, 255, .04);
+  border: 1px solid rgba(255, 255, 255, .08);
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--gray);
+  transition: transform .25s, color .25s, border-color .25s, background .25s, box-shadow .25s;
+  cursor: none;
+}
+
+.chip:hover {
+  transform: translateY(-4px);
+  color: var(--white);
+  border-color: var(--indigo-light);
+  background: rgba(99, 102, 241, .12);
+  box-shadow: 0 8px 24px rgba(79, 70, 229, .25);
+}
+
+@media (max-width: 900px) {
+  .skills-grid { grid-template-columns: 1fr; gap: 32px; }
+}
